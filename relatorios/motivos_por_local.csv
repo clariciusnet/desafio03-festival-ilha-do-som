@@ -1,0 +1,5 @@
+﻿local,Fila,Estoque,Pagamento,Principal motivo,Total
+Bar Central,5,4,3,Fila,12
+Bar Lagoa,3,1,3,Fila / Pagamento,7
+Bar Palco Principal,3,2,4,Pagamento,9
+Praça de Alimentação,3,5,3,Estoque,11
